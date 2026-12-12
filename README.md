@@ -1,9 +1,9 @@
-# Loan EMI Calculator — Credit Samadhaan
+   ->  Loan EMI Calculator — Credit Samadhaan  <-
 
 A responsive, modular Loan EMI Calculator web application built using **React.js**, **Context API**, and **Tailwind CSS**, inspired by Credit Samadhaan's UI and CIBIL health guidelines.
 
 ## Live Demo
-- **Deployed App:** [Add your Vercel link here]
+->Deployed App:  https://credit-samadhaan-emi-six.vercel.app
 
 ## Features
 - **Accurate EMI Calculation:** Uses the standard reducing-balance formula `EMI = [P × R × (1+R)ⁿ] / [(1+R)ⁿ - 1]`.
