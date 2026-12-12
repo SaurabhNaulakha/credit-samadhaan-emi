@@ -1,16 +1,24 @@
-# React + Vite
+# Loan EMI Calculator — Credit Samadhaan
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive, modular Loan EMI Calculator web application built using **React.js**, **Context API**, and **Tailwind CSS**, inspired by Credit Samadhaan's UI and CIBIL health guidelines.
 
-Currently, two official plugins are available:
+## Live Demo
+- **Deployed App:** [Add your Vercel link here]
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
+- **Accurate EMI Calculation:** Uses the standard reducing-balance formula `EMI = [P × R × (1+R)ⁿ] / [(1+R)ⁿ - 1]`.
+- **Flexible Tenure Unit:** Switch seamlessly between **Months** and **Years** with automatic conversion.
+- **Principal vs. Interest Breakdown:** Displays monthly EMI, total interest payable, total repayment amount, and a visual ratio bar.
+- **Progressive Disclosure UX:** Clean, focused input form with preset loan amounts and validation before revealing results.
+- **Light & Dark Theme:** Persistent theme toggle powered by Context API and `localStorage`.
+- **CIBIL Health Tips:** Actionable best practices aligned with Credit Samadhaan's credit improvement guide.
 
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Folder Structure
+```text
+src/
+├── components/       # Modular UI components (Header, HeroBanner, EmiForm, EmiSummary, CreditTips)
+├── constants/        # Default form states, presets, and CIBIL tip data
+├── context/          # EmiContext for centralized state and theme management
+├── utils/            # Pure EMI calculation, validation, and INR formatting helpers
+├── App.jsx
+└── index.css
